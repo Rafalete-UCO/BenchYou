@@ -1,0 +1,11 @@
+maquina,ejecucion,seq_lectura_MBs,iops_4k_q32,lat_p99_4k_q1_us,estado
+portatil,1,7071.7,167784,125.4,VALID
+portatil,2,5951.8,165008,122.4,VALID
+portatil,3,4581.4,148003,88.6,VALID
+portatil,4,4889.9,171640,105.0,VALID
+portatil,5,4850.6,170724,81.4,VALID
+portatil,6,5287.5,168319,87.6,VALID
+portatil,7,4909.3,169478,87.6,VALID
+portatil,8,4854.3,169907,77.3,VALID
+portatil,9,4863.1,168761,106.0,VALID
+portatil,10,4821.6,168145,87.6,VALID

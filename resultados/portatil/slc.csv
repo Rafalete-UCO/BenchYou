@@ -1,0 +1,11 @@
+maquina,fase,lectura,minutos_desde_escritura,lectura_MBs,temp_ssd_C
+portatil,fresco,1,0,5973.2,64
+portatil,fresco,2,0,6676.4,72
+portatil,fresco,3,0,5980.1,75
+portatil,fresco,4,1,6586.8,78
+portatil,fresco,5,1,5800.6,79
+portatil,asentado,1,21,6108.1,58
+portatil,asentado,2,22,5254.6,65
+portatil,asentado,3,22,5243.4,69
+portatil,asentado,4,22,6108.7,72
+portatil,asentado,5,23,6106.0,74

@@ -1,0 +1,142 @@
+===== Maquina: portatil   Fecha: dom 29 nov 2026 12:38:17 CET
+===== CPU
+Arquitectura:                             x86_64
+modo(s) de operación de las CPUs:         32-bit, 64-bit
+Tamaños de las direcciones:               48 bits physical, 48 bits virtual
+Orden de los bytes:                       Little Endian
+CPU(s):                                   16
+Lista de la(s) CPU(s) en línea:           0-15
+ID de fabricante:                         AuthenticAMD
+Nombre del modelo:                        AMD Ryzen 7 250 w/ Radeon 780M Graphics
+Familia de CPU:                           25
+Modelo:                                   117
+Hilo(s) de procesamiento por núcleo:      2
+Núcleo(s) por «socket»:                   8
+«Socket(s)»:                              1
+Revisión:                                 2
+Microcode version:                        0xa70520a
+Aumento de frecuencia:                    activada
+CPU(s) factor de escala MHz:              39%
+CPU MHz máx.:                             5134,8892
+CPU MHz mín.:                             419,1750
+BogoMIPS:                                 6588,46
+Indicadores:                              fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid overflow_recov succor smca fsrm flush_l1d amd_lbr_pmc_freeze
+Virtualización:                           AMD-V
+Caché L1d:                                256 KiB (8 instancias)
+Caché L1i:                                256 KiB (8 instancias)
+Caché L2:                                 8 MiB (8 instancias)
+Caché L3:                                 16 MiB (1 instancia)
+Modo(s) NUMA:                             1
+CPU(s) del nodo NUMA 0:                   0-15
+Vulnerabilidad Gather data sampling:      Not affected
+Vulnerabilidad Ghostwrite:                Not affected
+Vulnerabilidad Indirect target selection: Not affected
+Vulnerabilidad Itlb multihit:             Not affected
+Vulnerabilidad L1tf:                      Not affected
+Vulnerabilidad Mds:                       Not affected
+Vulnerabilidad Meltdown:                  Not affected
+Vulnerabilidad Mmio stale data:           Not affected
+Vulnerabilidad Old microcode:             Not affected
+Vulnerabilidad Reg file data sampling:    Not affected
+Vulnerabilidad Retbleed:                  Not affected
+Vulnerabilidad Spec rstack overflow:      Mitigation; Safe RET
+Vulnerabilidad Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerabilidad Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerabilidad Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerabilidad Srbds:                     Not affected
+Vulnerabilidad Tsa:                       Mitigation; Clear CPU buffers
+Vulnerabilidad Tsx async abort:           Not affected
+Vulnerabilidad Vmscape:                   Mitigation; IBPB before exit to userspace
+===== Caches
+NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
+L1d       32K     256K    8 Data            1    64        1             64
+L1i       32K     256K    8 Instruction     1    64        1             64
+L2         1M       8M    8 Unified         2  2048        1             64
+L3        16M      16M   16 Unified         3 16384        1             64
+===== Memoria
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:            30Gi       3,8Gi        11Gi        16Mi        15Gi        26Gi
+Inter:          30Gi        49Mi        30Gi
+	Error Correction Type: None
+	Size: 16 GiB
+	Type: DDR5
+	Speed: 5600 MT/s
+	Manufacturer: Samsung
+	Part Number: M425R2GA3EB0-CWMOL  
+	Configured Memory Speed: 5600 MT/s
+	Module Manufacturer ID: Bank 1, Hex 0xCE
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 16 GiB
+	Cache Size: None
+	Logical Size: None
+	Size: 16 GiB
+	Type: DDR5
+	Speed: 5600 MT/s
+	Manufacturer: Samsung
+	Part Number: M425R2GA3EB0-CWMOL  
+	Configured Memory Speed: 5600 MT/s
+	Module Manufacturer ID: Bank 1, Hex 0xCE
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 16 GiB
+	Cache Size: None
+	Logical Size: None
+===== Discos
+NAME    MODEL                        SIZE ROTA TRAN
+zram0                               30,6G    0 
+nvme0n1 SAMSUNG MZAL8512HFLU-00BL2 476,9G    0 nvme
+===== GPU
+01:00.0 VGA compatible controller: NVIDIA Corporation GB206M [GeForce RTX 5060 Max-Q / Mobile] (rev a1)
+c3:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] HawkPoint1 (rev b5)
+===== Red
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+enp4s0           DOWN           38:a7:46:51:21:dd <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+wlan0            UP             7c:fa:80:d7:0a:43 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tailscale0       UNKNOWN        <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> 
+docker0          DOWN           9e:13:6b:4b:50:4d <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+--- docker0
+	Speed: Unknown!
+	Duplex: Unknown! (255)
+--- enp4s0
+	Speed: Unknown!
+	Duplex: Unknown! (255)
+--- tailscale0
+	Speed: Unknown!
+	Duplex: Full
+--- wlan0
+===== Sistema
+Linux lenovolegion5 7.3.6-3-cachyos #1 SMP PREEMPT_DYNAMIC Thu, 26 Nov 2026 16:11:45 +0000 x86_64 GNU/Linux
+NAME="CachyOS Linux"
+PRETTY_NAME="CachyOS"
+ID=cachyos
+ID_LIKE=arch
+===== Compilador
+gcc (GCC) 16.2.1 20261122
+===== Gobernador y frecuencias
+analyzing CPU 4:
+  driver: amd-pstate-epp
+  CPUs which run at the same hardware frequency: 4
+  CPUs which need to have their frequency coordinated by software: 4
+  energy performance preference: performance
+  hardware limits: 419 MHz - 5.13 GHz
+  available cpufreq governors: performance powersave
+  current policy: frequency should be within 1.10 GHz and 5.13 GHz.
+                  The governor "performance" may decide which speed to use
+                  within this range.
+  current CPU frequency: Unable to call hardware
+  current CPU frequency: 2.94 GHz (asserted by call to kernel)
+  boost state support:
+    Supported: yes
+    Active: yes
+  amd-pstate limits:
+    Highest Performance: 196. Maximum Frequency: 5.13 GHz.
+    Nominal Performance: 126. Nominal Frequency: 3.30 GHz.
+    Lowest Non-linear Performance: 42. Lowest Non-linear Frequency: 1.10 GHz.
+    Lowest Performance: 16. Lowest Frequency: 400 MHz.
+    Preferred Core Support: 1. Preferred Core Ranking: 208.
+===== Turbo (0 = activado, 1 = desactivado; solo Intel)
+===== Perfil de energia
+performance
+===== Alimentacion
+Cargador conectado
