@@ -1,6 +1,6 @@
 <div align="center">
 
-# cesi_benchmark
+# BenchYou
 
 **Benchmark reproducible para comparar dos PCs Linux (CPU, memoria, disco, red, IA y energia) con analisis estadistico riguroso.**
 
